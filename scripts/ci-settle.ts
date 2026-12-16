@@ -199,8 +199,3 @@ export function mainRuns(
   }
   return { runs, page: MAIN_PAGE * MAIN_PAGES };
 }
-
-// Deliberately broken for a CI proof (lint: noDebugger); reverted in the next commit.
-export function ciGateProbe(): void {
-  debugger;
-}
