@@ -1168,6 +1168,7 @@ export * from "./finishPersonalAiSignInHeaders";
 export * from "./finishRecorderBrowserTaskHeaders";
 export * from "./finishSignInHeaders";
 export * from "./firstTouch";
+export * from "./firstTouchOriginRefusedResponse";
 export * from "./firstTouchReport";
 export * from "./followUpCancelled";
 export * from "./followUpNotFoundResponse";
